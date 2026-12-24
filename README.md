@@ -47,7 +47,7 @@ const pratikbif26 = {
  
 <em>I am based in Jalna, Maharashtra, and open to relocating anywhere in India.</em>
  
-> report the failures along with the numbers.
+> Report the failures along with the numbers.
  
 ---
  
