@@ -28,7 +28,6 @@ const pratikbif26 = {
   github: "@pratikbif26",
   role: "Bioinformatics Analyst | NGS Data Analysis",
   education: "M.Sc. Bioinformatics, NIMS University (2026)",
-  currently: "Looking for a fresher bioinformatics role",
   interests: [
     "Pipeline Building",
     "Variant Calling",
@@ -256,7 +255,7 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
  
 ## 07. let's make something useful
  
-<em>Hiring a Bioinformatics Analyst or NGS Data Analyst?</em>
+<em> </em>
 <em>Email me at pratikparlekar25@gmail.com.</em>
  
 <br/>
@@ -271,7 +270,7 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
  
 <em>Thanks for reading.</em>
  
-<sub><em>Pipelines, variants and copy numbers.</em> <!----> </sub>
+<sub><em> </em> <!----> </sub>
  
 <br/><br/>
  
