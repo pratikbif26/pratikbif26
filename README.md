@@ -54,17 +54,26 @@ const pratikbif26 = {
  
 <div align="center">
  
-<img src="https://skillicons.dev/icons?i=bash,linux,docker,git,github,r,mysql,flask&perline=8&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=linux,docker,github,aws,terraform,py&theme=dark" alt="Development tools" />
+<br/>
+<img src="https://img.shields.io/badge/Nextflow-DSL2-23aa62?style=for-the-badge&logo=nextflow&logoColor=white" alt="Nextflow" />
+<img src="https://img.shields.io/badge/Snakemake-39a275?style=for-the-badge" alt="Snakemake" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
  
 <br/><br/>
  
-<img src="https://img.shields.io/badge/Nextflow-07050C?style=flat-square&logoColor=white" alt="Nextflow" />
-<img src="https://img.shields.io/badge/Snakemake-A66CCD?style=flat-square&logoColor=white" alt="Snakemake" />
-<img src="https://img.shields.io/badge/Docker-C59BFF?style=flat-square&logo=docker&logoColor=07050C" alt="Docker" />
-<img src="https://img.shields.io/badge/Conda-07050C?style=flat-square&logo=anaconda&logoColor=white" alt="Conda" />
-<img src="https://img.shields.io/badge/GATK-A66CCD?style=flat-square&logoColor=white" alt="GATK" />
-<img src="https://img.shields.io/badge/R-C59BFF?style=flat-square&logo=r&logoColor=07050C" alt="R" />
-<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/NGS_Analysis-07050C?style=flat-square" alt="NGS Analysis" />
+<img src="https://img.shields.io/badge/Variant_Calling-A66CCD?style=flat-square" alt="Variant Calling" />
+<img src="https://img.shields.io/badge/Metagenomics-C59BFF?style=flat-square&logoColor=07050C" alt="Metagenomics" />
+<img src="https://img.shields.io/badge/CNV_Detection-07050C?style=flat-square" alt="CNV Detection" />
+<img src="https://img.shields.io/badge/RNA--seq-A66CCD?style=flat-square" alt="RNA-seq" />
+<img src="https://img.shields.io/badge/Pipeline_Development-C59BFF?style=flat-square&logoColor=07050C" alt="Pipeline Development" />
+<img src="https://img.shields.io/badge/Benchmarking-07050C?style=flat-square" alt="Benchmarking" />
+<img src="https://img.shields.io/badge/Bootstrap_Statistics-A66CCD?style=flat-square" alt="Bootstrap Statistics" />
+<img src="https://img.shields.io/badge/Data_Visualization-C59BFF?style=flat-square&logoColor=07050C" alt="Data Visualization" />
+<img src="https://img.shields.io/badge/Machine_Learning-07050C?style=flat-square" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/CI%2FCD-A66CCD?style=flat-square" alt="CI/CD" />
+<img src="https://img.shields.io/badge/Cloud_Emulation-C59BFF?style=flat-square&logoColor=07050C" alt="Cloud Emulation" />
  
 <br/><br/>
  
