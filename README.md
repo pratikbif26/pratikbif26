@@ -165,25 +165,29 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 ---
  
 ## 04. currently building
- 
+
 <div align="center">
- 
-### AWS PIPELINE PRACTICE
- 
-<em>Getting started with AWS through a hands-on project.</em>
- 
-<em>Using LocalStack to emulate AWS on my own machine.</em>
- 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
- 
+
+### GENE SNITCH
+
+<em>Listening to what genes give away about breast tumours.</em>
+
+<em>A learning project on breast RNA-seq (TCGA and GEO): a tumour-vs-normal model is finished, and a receptor subtype model (ER, PR, HER2) is in progress.</em>
+
+<img src="https://img.shields.io/badge/STATUS-SUBTYPE_MODEL_IN_PROGRESS-A66CCD?style=for-the-badge&labelColor=07050C" alt="In progress" />
+<img src="https://img.shields.io/badge/USE-RESEARCH_ONLY-C0392B?style=for-the-badge&labelColor=07050C" alt="Research only" />
+
 <br/><br/>
- 
-<a href="https://github.com/pratikbif26?tab=repositories">
-<img src="https://img.shields.io/badge/MY_REPOS-C59BFF?style=for-the-badge&logoColor=07050C" alt="Repositories" />
+
+<a href="https://github.com/pratikbif26/gene-snitch">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-C59BFF?style=for-the-badge&logoColor=07050C" alt="gene-snitch" />
 </a>
- 
+<a href="https://github.com/pratikbif26?tab=repositories">
+<img src="https://img.shields.io/badge/ALL_REPOS-C59BFF?style=for-the-badge&logoColor=07050C" alt="Repositories" />
+</a>
+
 </div>
- 
+
 ---
  
 ## 05. github activity
