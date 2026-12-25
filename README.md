@@ -80,7 +80,7 @@ const pratikbif26 = {
 <tr>
 <td width="50%" valign="top">
  
-### variant-caller-benchmark
+### variant-caller-showdown
  
 <em>DeepVariant, Strelka2 and GATK compared on GIAB HG001-HG005 chr20 exome data.</em>
  
@@ -95,7 +95,7 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 </td>
 <td width="50%" valign="top">
  
-### NIPT-Architecture
+### trisomy-scout
  
 <em>Copy-number analysis from shallow whole-genome sequencing.</em>
  
@@ -112,7 +112,7 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 <tr>
 <td width="50%" valign="top">
  
-### metagenomics-depth-analysis
+### how-deep-is-deep-enough
  
 <em>How sequencing depth changes taxonomic profiles.</em>
  
