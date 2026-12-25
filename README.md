@@ -104,7 +104,7 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 </td>
 <td width="50%" valign="top">
  
-### trisomy-scout
+### nipt-cnv-nf
  
 <em>Copy-number analysis from shallow whole-genome sequencing.</em>
  
