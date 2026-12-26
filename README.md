@@ -89,17 +89,22 @@ const pratikbif26 = {
 <tr>
 <td width="50%" valign="top">
  
-### variant-caller-showdown
+### CoreVariant
  
-<em>DeepVariant, Strelka2 and GATK compared on GIAB HG001-HG005 chr20 exome data.</em>
+<em>Upload a VCF and see what public databases say about each variant.</em>
  
-Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
+<em>ClinVar evidence, gnomAD frequency and prediction scores, with an optional AI explanation. Built with FastAPI and Docker.</em>
  
-<em>Built with Nextflow.</em>
+<em>Research use only; not clinically validated.</em>
  
-<a href="https://github.com/pratikbif26/variant-caller-benchmark">
-<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://corevariant.onrender.com/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-C59BFF?style=for-the-badge&logoColor=07050C" alt="CoreVariant live demo" />
 </a>
+<a href="https://github.com/pratikbif26/CoreVariant">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" alt="CoreVariant repository" />
+</a>
+ 
+<sub>The demo can take a short while to load the first time.</sub>
  
 </td>
 <td width="50%" valign="top">
@@ -136,15 +141,15 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 </td>
 <td width="50%" valign="top">
  
-### CoreVariant
+### variant-caller-showdown
  
-<em>Variant interpretation app for VCF files.</em>
+<em>DeepVariant, Strelka2 and GATK compared on GIAB HG001-HG005 chr20 exome data.</em>
  
-<em>Pulls ClinVar and dbSNP data and drafts ACMG-style summaries with an LLM.</em>
+Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
  
-<em>A prototype; not clinically validated.</em>
+<em>Built with Nextflow.</em>
  
-<a href="https://github.com/pratikbif26/CoreVariant">
+<a href="https://github.com/pratikbif26/variant-caller-benchmark">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
 </a>
  
@@ -156,6 +161,12 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 <summary><b><em>More projects</em></b></summary>
  
 <br/>
+ 
+**gene-snitch**
+ 
+<em>A learning project on breast RNA-seq (TCGA and GEO): a tumour-vs-normal model is finished, and a receptor subtype model (ER, PR, HER2) is in progress. Research use only.</em>
+ 
+[Explore repository](https://github.com/pratikbif26/gene-snitch)
  
 **SciFace**
  
@@ -177,19 +188,21 @@ Pooled SNP F1: 0.976, 0.965 and 0.910 (hard-filtered GATK).
 
 <div align="center">
 
-### GENE SNITCH
+### WRONG CROWD
 
-<em>Listening to what genes give away about breast tumours.</em>
+<em>Which single cells ended up in the wrong group?</em>
 
-<em>A learning project on breast RNA-seq (TCGA and GEO): a tumour-vs-normal model is finished, and a receptor subtype model (ER, PR, HER2) is in progress.</em>
+<em>A Nextflow pipeline for single-cell RNA-seq. It runs 243 analysis settings, scores how consistently each cell is grouped, and checks that score against known labels.</em>
 
-<img src="https://img.shields.io/badge/STATUS-SUBTYPE_MODEL_IN_PROGRESS-A66CCD?style=for-the-badge&labelColor=07050C" alt="In progress" />
-<img src="https://img.shields.io/badge/USE-RESEARCH_ONLY-C0392B?style=for-the-badge&labelColor=07050C" alt="Research only" />
+<em>Result so far: on the main blood-data test, the score did worse than four simpler measures.</em>
+
+<img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-A66CCD?style=for-the-badge&labelColor=07050C" alt="In progress" />
+<img src="https://img.shields.io/badge/BUILT_WITH-NEXTFLOW_%2B_R-3D0F3F?style=for-the-badge&labelColor=07050C" alt="Built with Nextflow and R" />
 
 <br/><br/>
 
-<a href="https://github.com/pratikbif26/gene-snitch">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-C59BFF?style=for-the-badge&logoColor=07050C" alt="gene-snitch" />
+<a href="https://github.com/pratikbif26/wrong-crowd">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-C59BFF?style=for-the-badge&logoColor=07050C" alt="wrong-crowd" />
 </a>
 <a href="https://github.com/pratikbif26?tab=repositories">
 <img src="https://img.shields.io/badge/ALL_REPOS-C59BFF?style=for-the-badge&logoColor=07050C" alt="Repositories" />
