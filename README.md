@@ -15,6 +15,15 @@
  
 <br/><br/>
  
+<b>Featured project: CoreVariant</b>
+<br/>
+<em>Upload a VCF and see what public databases say about each variant.</em>
+ 
+<a href="https://corevariant.onrender.com/"><img src="https://img.shields.io/badge/TRY_THE_LIVE_DEMO-C59BFF?style=for-the-badge&logoColor=07050C" alt="Try the CoreVariant live demo" /></a>
+<a href="https://github.com/pratikbif26/CoreVariant"><img src="https://img.shields.io/badge/VIEW_CODE-07050C?style=for-the-badge&logo=github&logoColor=white" alt="View the CoreVariant code" /></a>
+<br/>
+<sub>The demo can take a short while to load the first time.</sub>
+ 
 <img src="https://komarev.com/ghpvc/?username=pratikbif26&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
  
 </div>
